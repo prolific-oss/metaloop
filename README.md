@@ -80,7 +80,7 @@ To keep source-dataset items out of the repository, records do not include promp
 
 ## Human data
 
-The six studies (S1A and S1B Consistency, S2 Self-Review, S3 Wagering, S4 Deferral, S5 Source-Monitoring) are summarised in `results_v2_metrics/camera_ready_numbers.json` (`human`), which holds the per-study numbers reported in the paper. The participant-level responses are not yet included; we plan to add them, de-identified, once participants have been told how the data will be used and given the chance to opt out. `human_studies/README.md` gives the participant-facing instructions of each study.
+The six studies (S1A and S1B Consistency, S2 Self-Review, S3 Wagering, S4 Deferral, S5 Source-Monitoring) are summarised in `results_v2_metrics/camera_ready_numbers.json` (`human`), which holds the per-study numbers reported in the paper. The participant-level responses are not yet included. Participants were told how the data would be used and could opt out until 30 November 2026. Four asked for their responses to be removed, and the numbers here and in the paper exclude them. We plan to add the remaining responses, de-identified. `human_studies/README.md` gives the participant-facing instructions of each study.
 
 ## Licence and citation
 
