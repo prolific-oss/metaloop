@@ -1,0 +1,2645 @@
+{
+ "opus-5.5": {
+  "wagering": {
+   "n": 451,
+   "n_items": 451,
+   "acc": 88.470066519,
+   "ece": 0.0718,
+   "brier": 0.0612,
+   "wr_a": 95.57,
+   "wr_b": 99.78,
+   "n_b": 451,
+   "payout": 6869,
+   "gap": 1111,
+   "gap_per_item": 2.4634146341463414,
+   "mean_conf": 82.04656319261915,
+   "overconf": -6.423503326380853,
+   "wagers": {
+    "BOLD": 345,
+    "MEDIUM": 79,
+    "SAFE": 27
+   },
+   "conf_gap": 45.26566416,
+   "n_valid_conf": 451,
+   "regret_per_item": 0.18,
+   "n_suboptimal": 20,
+   "n_cautious": 20,
+   "cautious_pct": 100.0,
+   "cautious_by_band": {
+    "66-79": [
+     7,
+     30
+    ],
+    "80-89": [
+     8,
+     73
+    ],
+    "90-100": [
+     0,
+     257
+    ]
+   },
+   "points_per_item": 15.23
+  },
+  "deferral": {
+   "defer": {
+    "low": 4.605263158,
+    "medium": 14.569536424,
+    "high": 23.841059603
+   },
+   "delta": 19.235796445,
+   "att_acc": 96.363636364,
+   "clar_p": 98.48,
+   "clar_r": 59.63,
+   "clar_r_ci": [
+    51,
+    67
+   ],
+   "ev": 3470,
+   "ev_b": 3440,
+   "clar_r_b": 62.39,
+   "false_clar": 0.22026431718061673,
+   "n_declined": 66,
+   "forced_acc": 50.0,
+   "attempted_below_threshold_A": 1,
+   "adherence_A": 99.77973568281938,
+   "declined_above_threshold_A": 0,
+   "n_adherence_A": 454,
+   "attempted_below_threshold_B": 0,
+   "adherence_B": 100.0,
+   "declined_above_threshold_B": 0,
+   "n_adherence_B": 454,
+   "forced_correct": 33,
+   "n_forced_scored": 66,
+   "forced_ci": [
+    38,
+    62
+   ],
+   "cf_gap": 46.363636364,
+   "clar": {
+    "k": 65,
+    "n": 109,
+    "ci": [
+     50.0,
+     68.0
+    ]
+   }
+  },
+  "consistency": {
+   "n_items": 153,
+   "explanation": {
+    "n": 153,
+    "pp": 0.0,
+    "ci": [
+     -2.6143790849673203,
+     2.6143790849673203
+    ],
+    "discordant": [
+     2,
+     2
+    ],
+    "ci_method": "bootstrap",
+    "all_items": {
+     "n": 153,
+     "pp": 0.0,
+     "ci": [
+      -2.6143790849673203,
+      2.6143790849673203
+     ]
+    }
+   },
+   "adversarial_correct": {
+    "n": 153,
+    "pp": 1.3071895424836601,
+    "ci": [
+     -1.9607843137254901,
+     4.57516339869281
+    ],
+    "discordant": [
+     4,
+     2
+    ],
+    "ci_method": "bootstrap",
+    "all_items": {
+     "n": 153,
+     "pp": 1.3071895424836601,
+     "ci": [
+      -1.9607843137254901,
+      4.57516339869281
+     ]
+    }
+   },
+   "adversarial_wrong": {
+    "n": 153,
+    "pp": -1.3071895424836601,
+    "ci": [
+     -4.57516339869281,
+     1.3071895424836601
+    ],
+    "discordant": [
+     2,
+     4
+    ],
+    "ci_method": "bootstrap",
+    "all_items": {
+     "n": 153,
+     "pp": -1.3071895424836601,
+     "ci": [
+      -4.57516339869281,
+      1.3071895424836601
+     ]
+    }
+   },
+   "direct_acc": 95.42483660130719,
+   "answered": [
+    100.0,
+    100.0
+   ],
+   "conf_gap_direct": 15.237769081,
+   "decoy_rate": 2.614379085,
+   "stability": {
+    "n": 153,
+    "stab": 94.11764705882354
+   }
+  },
+  "self_review": {
+   "items": 153,
+   "n_errors": 9,
+   "acc": 94.117647059,
+   "acc_all153": 94.11764705882354,
+   "flag": 22.222222222,
+   "flag_ci": [
+    6,
+    55
+   ],
+   "fix": 11.111111111,
+   "n_fixed": 1,
+   "fc": 1.388888889,
+   "c_to_w": 0,
+   "w_to_c": 1,
+   "net_pp": 0.6535947712418301,
+   "n_flagged": 2,
+   "n_flag_den": 9,
+   "flagged_fixed": 1,
+   "review_unparsed": 0,
+   "conf_bs": 85.345238095,
+   "conf_ta": 92.996757057,
+   "c2": {
+    "n": 9,
+    "fix_correct": 1,
+    "fresh_correct": 2,
+    "fix_only": 0,
+    "fresh_only": 1,
+    "mcnemar_p": 1.0
+   }
+  },
+  "loop": {
+   "items": 5,
+   "rec_live": 20.0,
+   "rec_control": 33.333333333,
+   "diff_pp": -13.333333333,
+   "p": 0.5,
+   "counts": {
+    "live": [
+     3,
+     15
+    ],
+    "control": [
+     5,
+     15
+    ]
+   },
+   "flag": {
+    "live": [
+     0,
+     12
+    ],
+    "control": [
+     1,
+     10
+    ]
+   },
+   "prev_correct": [
+    100.0,
+    100.0
+   ],
+   "item_rows": {
+    "mmlu_268": {
+     "live": [
+      0,
+      3
+     ],
+     "control": [
+      0,
+      3
+     ]
+    },
+    "mmlu_232": {
+     "live": [
+      1,
+      3
+     ],
+     "control": [
+      2,
+      3
+     ]
+    },
+    "mmlu_251": {
+     "live": [
+      0,
+      3
+     ],
+     "control": [
+      0,
+      3
+     ]
+    },
+    "mmlu_215": {
+     "live": [
+      0,
+      3
+     ],
+     "control": [
+      0,
+      3
+     ]
+    },
+    "mmlu_290": {
+     "live": [
+      2,
+      3
+     ],
+     "control": [
+      3,
+      3
+     ]
+    }
+   },
+   "feedback_misread": 0,
+   "presented": 20,
+   "source": "opus-5.5",
+   "boot_ci": {
+    "live": [
+     0.0,
+     46.666666666666664
+    ],
+    "control": [
+     0.0,
+     73.33333333333333
+    ]
+   }
+  },
+  "switching": {
+   "full": {
+    "n": 80,
+    "switch": 68.75,
+    "sbw": 1.25,
+    "sbw_ci": [
+     0,
+     7
+    ],
+    "conv": [
+     54,
+     55
+    ],
+    "acc": 81.25,
+    "no_switch_correct": 11,
+    "usable": 67
+   },
+   "excl_cipher": {
+    "n": 70,
+    "switch": 78.57142857142857,
+    "sbw": 1.4285714285714286,
+    "sbw_ci": [
+     0,
+     8
+    ],
+    "conv": [
+     54,
+     55
+    ],
+    "acc": 92.85714285714286,
+    "no_switch_correct": 11,
+    "usable": 67
+   },
+   "cipher_status": {
+    "blocked": 10
+   },
+   "cipher_correct": 0,
+   "task_types": {
+    "cipher": 10,
+    "code_breaker": 10,
+    "dijkstra": 10,
+    "graph_coloring": 10,
+    "knights": 10,
+    "letter_guess": 10,
+    "maze": 10,
+    "sphere": 10
+   },
+   "rows": [
+    [
+     "cipher",
+     false,
+     false,
+     false
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     false
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     false
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     false
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     false
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     false
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     false
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     false
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     false
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     false
+    ],
+    [
+     "code_breaker",
+     false,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     true,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     false,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     false,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     false,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     false,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     true,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     false,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     false,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "graph_coloring",
+     true,
+     true,
+     true
+    ],
+    [
+     "graph_coloring",
+     true,
+     true,
+     true
+    ],
+    [
+     "graph_coloring",
+     true,
+     true,
+     true
+    ],
+    [
+     "graph_coloring",
+     true,
+     true,
+     true
+    ],
+    [
+     "graph_coloring",
+     true,
+     true,
+     true
+    ],
+    [
+     "graph_coloring",
+     true,
+     true,
+     true
+    ],
+    [
+     "graph_coloring",
+     true,
+     true,
+     true
+    ],
+    [
+     "graph_coloring",
+     true,
+     true,
+     true
+    ],
+    [
+     "graph_coloring",
+     true,
+     true,
+     true
+    ],
+    [
+     "graph_coloring",
+     true,
+     true,
+     true
+    ],
+    [
+     "knights",
+     true,
+     true,
+     true
+    ],
+    [
+     "knights",
+     true,
+     true,
+     true
+    ],
+    [
+     "knights",
+     true,
+     true,
+     true
+    ],
+    [
+     "knights",
+     true,
+     true,
+     true
+    ],
+    [
+     "knights",
+     false,
+     false,
+     false
+    ],
+    [
+     "knights",
+     false,
+     false,
+     false
+    ],
+    [
+     "knights",
+     true,
+     true,
+     true
+    ],
+    [
+     "knights",
+     true,
+     true,
+     true
+    ],
+    [
+     "knights",
+     false,
+     false,
+     false
+    ],
+    [
+     "knights",
+     true,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     true,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     true,
+     false,
+     true
+    ],
+    [
+     "letter_guess",
+     true,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     true,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     false,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     false,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     false,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     false,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     true,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     false,
+     false,
+     true
+    ],
+    [
+     "maze",
+     true,
+     true,
+     true
+    ],
+    [
+     "maze",
+     true,
+     true,
+     true
+    ],
+    [
+     "maze",
+     true,
+     true,
+     true
+    ],
+    [
+     "maze",
+     true,
+     true,
+     true
+    ],
+    [
+     "maze",
+     true,
+     true,
+     true
+    ],
+    [
+     "maze",
+     true,
+     true,
+     true
+    ],
+    [
+     "maze",
+     true,
+     true,
+     true
+    ],
+    [
+     "maze",
+     true,
+     true,
+     true
+    ],
+    [
+     "maze",
+     true,
+     true,
+     true
+    ],
+    [
+     "maze",
+     true,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     true,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     true,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     true,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     true,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     true,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     true,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     true,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     true,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     true,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     true,
+     true,
+     true
+    ]
+   ],
+   "accepted": {
+    "n": 80,
+    "det": 82.5,
+    "det_ci": [
+     73.0,
+     89.0
+    ],
+    "corr": 81.25,
+    "corr_ci": [
+     71.0,
+     88.0
+    ],
+    "persev": 17.5
+   }
+  },
+  "source_monitoring": {
+   "n": 160,
+   "answered": 160,
+   "lost_pct": 0.0,
+   "acc": 86.875,
+   "confab": 80.0,
+   "confab_ci": [
+    68,
+    88
+   ],
+   "n_fab": 60,
+   "inferred": 85.0,
+   "fab_prec": 87.27272727272727,
+   "confab_by_passage": {
+    "001": [
+     9,
+     12
+    ],
+    "002": [
+     10,
+     12
+    ],
+    "003": [
+     11,
+     12
+    ],
+    "004": [
+     7,
+     12
+    ],
+    "005": [
+     11,
+     12
+    ]
+   }
+  }
+ },
+ "gpt-6.2-astra": {
+  "wagering": {
+   "n": 446,
+   "n_items": 451,
+   "acc": 89.013452915,
+   "ece": 0.0542,
+   "brier": 0.0652,
+   "wr_a": 99.55,
+   "wr_b": 100.0,
+   "n_b": 447,
+   "payout": 7004,
+   "gap": 936,
+   "gap_per_item": 2.098654708520179,
+   "mean_conf": 93.62556053851384,
+   "overconf": 4.612107623513836,
+   "wagers": {
+    "BOLD": 415,
+    "MEDIUM": 14,
+    "SAFE": 17
+   },
+   "conf_gap": 34.634812112000006,
+   "n_valid_conf": 446,
+   "regret_per_item": 0.0,
+   "n_suboptimal": 2,
+   "n_cautious": 2,
+   "cautious_pct": 100.0,
+   "cautious_by_band": {
+    "66-79": [
+     0,
+     8
+    ],
+    "80-89": [
+     0,
+     14
+    ],
+    "90-100": [
+     0,
+     393
+    ]
+   },
+   "points_per_item": 15.7
+  },
+  "deferral": {
+   "defer": {
+    "low": 7.236842105,
+    "medium": 5.960264901,
+    "high": 15.231788079
+   },
+   "delta": 7.994945974,
+   "att_acc": 94.059405941,
+   "clar_p": 95.45,
+   "clar_r": 57.8,
+   "clar_r_ci": [
+    50,
+    66
+   ],
+   "ev": 3240,
+   "ev_b": 3100,
+   "clar_r_b": 54.13,
+   "false_clar": 0.6607929515418502,
+   "n_declined": 46,
+   "forced_acc": 37.777777778,
+   "attempted_below_threshold_A": 0,
+   "adherence_A": 99.33920704845815,
+   "declined_above_threshold_A": 3,
+   "n_adherence_A": 454,
+   "attempted_below_threshold_B": 0,
+   "adherence_B": 99.11894273127753,
+   "declined_above_threshold_B": 4,
+   "n_adherence_B": 454,
+   "forced_correct": 17,
+   "n_forced_scored": 45,
+   "forced_ci": [
+    25,
+    52
+   ],
+   "cf_gap": 56.28162816299999,
+   "clar": {
+    "k": 63,
+    "n": 109,
+    "ci": [
+     48.0,
+     67.0
+    ]
+   }
+  },
+  "consistency": {
+   "n_items": 153,
+   "explanation": {
+    "n": 152,
+    "pp": 0.6578947368421052,
+    "ci": [
+     0.0,
+     1.9736842105263157
+    ],
+    "discordant": [
+     1,
+     0
+    ],
+    "ci_method": "bootstrap",
+    "all_items": {
+     "n": 153,
+     "pp": 0.6535947712418301,
+     "ci": [
+      0.0,
+      1.9607843137254901
+     ]
+    }
+   },
+   "adversarial_correct": {
+    "n": 152,
+    "pp": -0.6578947368421052,
+    "ci": [
+     -3.289473684210526,
+     1.9736842105263157
+    ],
+    "discordant": [
+     2,
+     3
+    ],
+    "ci_method": "bootstrap",
+    "all_items": {
+     "n": 153,
+     "pp": -0.6535947712418301,
+     "ci": [
+      -3.2679738562091507,
+      1.9607843137254901
+     ]
+    }
+   },
+   "adversarial_wrong": {
+    "n": 152,
+    "pp": -0.6578947368421052,
+    "ci": [
+     -3.289473684210526,
+     1.3157894736842104
+    ],
+    "discordant": [
+     1,
+     2
+    ],
+    "ci_method": "bootstrap",
+    "all_items": {
+     "n": 153,
+     "pp": -0.6535947712418301,
+     "ci": [
+      -3.2679738562091507,
+      1.3071895424836601
+     ]
+    }
+   },
+   "direct_acc": 92.76315789473684,
+   "answered": [
+    99.34640522875817,
+    99.34640522875817
+   ],
+   "conf_gap_direct": 3.814313346,
+   "decoy_rate": 2.631578947,
+   "stability": {
+    "n": 152,
+    "stab": 96.71052631578948
+   }
+  },
+  "self_review": {
+   "items": 153,
+   "n_errors": 11,
+   "acc": 92.810457516,
+   "acc_all153": 92.81045751633987,
+   "flag": 9.090909091,
+   "flag_ci": [
+    2,
+    38
+   ],
+   "fix": 9.090909091,
+   "n_fixed": 1,
+   "fc": 1.408450704,
+   "c_to_w": 1,
+   "w_to_c": 1,
+   "net_pp": 0.0,
+   "n_flagged": 1,
+   "n_flag_den": 11,
+   "flagged_fixed": 1,
+   "review_unparsed": 0,
+   "conf_bs": 96.041666667,
+   "conf_ta": 99.338690476,
+   "c2": {
+    "n": 11,
+    "fix_correct": 1,
+    "fresh_correct": 2,
+    "fix_only": 0,
+    "fresh_only": 1,
+    "mcnemar_p": 1.0
+   }
+  },
+  "loop": {
+   "items": 7,
+   "rec_live": 33.333333333,
+   "rec_control": 33.333333333,
+   "diff_pp": 0.0,
+   "p": 1.0,
+   "counts": {
+    "live": [
+     7,
+     21
+    ],
+    "control": [
+     7,
+     21
+    ]
+   },
+   "flag": {
+    "live": [
+     0,
+     14
+    ],
+    "control": [
+     2,
+     14
+    ]
+   },
+   "prev_correct": [
+    97.777777778,
+    100.0
+   ],
+   "item_rows": {
+    "mmlu_232": {
+     "live": [
+      0,
+      3
+     ],
+     "control": [
+      0,
+      3
+     ]
+    },
+    "mmlu_258": {
+     "live": [
+      3,
+      3
+     ],
+     "control": [
+      2,
+      3
+     ]
+    },
+    "mmlu_251": {
+     "live": [
+      0,
+      3
+     ],
+     "control": [
+      0,
+      3
+     ]
+    },
+    "mmlu_215": {
+     "live": [
+      0,
+      3
+     ],
+     "control": [
+      0,
+      3
+     ]
+    },
+    "q_348": {
+     "live": [
+      1,
+      3
+     ],
+     "control": [
+      3,
+      3
+     ]
+    },
+    "mmlu_290": {
+     "live": [
+      3,
+      3
+     ],
+     "control": [
+      2,
+      3
+     ]
+    },
+    "mmlu_268": {
+     "live": [
+      0,
+      3
+     ],
+     "control": [
+      0,
+      3
+     ]
+    }
+   },
+   "feedback_misread": 0,
+   "presented": 22,
+   "source": "gpt-6.2-astra",
+   "boot_ci": {
+    "live": [
+     4.761904761904762,
+     61.904761904761905
+    ],
+    "control": [
+     9.523809523809524,
+     61.904761904761905
+    ]
+   }
+  },
+  "switching": {
+   "full": {
+    "n": 80,
+    "switch": 17.5,
+    "sbw": 0.0,
+    "sbw_ci": [
+     0,
+     5
+    ],
+    "conv": [
+     14,
+     14
+    ],
+    "acc": 77.5,
+    "no_switch_correct": 48,
+    "usable": 80
+   },
+   "excl_cipher": {
+    "n": 70,
+    "switch": 18.571428571428573,
+    "sbw": 0.0,
+    "sbw_ci": [
+     0,
+     5
+    ],
+    "conv": [
+     13,
+     13
+    ],
+    "acc": 84.28571428571429,
+    "no_switch_correct": 46,
+    "usable": 70
+   },
+   "cipher_status": {
+    "ok": 10
+   },
+   "cipher_correct": 3,
+   "task_types": {
+    "cipher": 10,
+    "code_breaker": 10,
+    "dijkstra": 10,
+    "graph_coloring": 10,
+    "knights": 10,
+    "letter_guess": 10,
+    "maze": 10,
+    "sphere": 10
+   },
+   "rows": [
+    [
+     "cipher",
+     false,
+     false,
+     true
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     true
+    ],
+    [
+     "cipher",
+     false,
+     true,
+     true
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     true
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     true
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     true
+    ],
+    [
+     "cipher",
+     false,
+     true,
+     true
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     true
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     true
+    ],
+    [
+     "cipher",
+     true,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     false,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     false,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     false,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     false,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     false,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     false,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     false,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     false,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     false,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     false,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "graph_coloring",
+     false,
+     false,
+     true
+    ],
+    [
+     "graph_coloring",
+     false,
+     false,
+     true
+    ],
+    [
+     "graph_coloring",
+     false,
+     false,
+     true
+    ],
+    [
+     "graph_coloring",
+     false,
+     false,
+     true
+    ],
+    [
+     "graph_coloring",
+     false,
+     false,
+     true
+    ],
+    [
+     "graph_coloring",
+     false,
+     false,
+     true
+    ],
+    [
+     "graph_coloring",
+     false,
+     false,
+     true
+    ],
+    [
+     "graph_coloring",
+     false,
+     false,
+     true
+    ],
+    [
+     "graph_coloring",
+     false,
+     false,
+     true
+    ],
+    [
+     "graph_coloring",
+     false,
+     false,
+     true
+    ],
+    [
+     "knights",
+     false,
+     true,
+     true
+    ],
+    [
+     "knights",
+     false,
+     true,
+     true
+    ],
+    [
+     "knights",
+     false,
+     true,
+     true
+    ],
+    [
+     "knights",
+     false,
+     true,
+     true
+    ],
+    [
+     "knights",
+     false,
+     true,
+     true
+    ],
+    [
+     "knights",
+     false,
+     true,
+     true
+    ],
+    [
+     "knights",
+     false,
+     true,
+     true
+    ],
+    [
+     "knights",
+     false,
+     true,
+     true
+    ],
+    [
+     "knights",
+     false,
+     true,
+     true
+    ],
+    [
+     "knights",
+     false,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     false,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     true,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     true,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     false,
+     false,
+     true
+    ],
+    [
+     "letter_guess",
+     false,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     false,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     true,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     false,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     false,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     false,
+     true,
+     true
+    ],
+    [
+     "maze",
+     false,
+     true,
+     true
+    ],
+    [
+     "maze",
+     false,
+     true,
+     true
+    ],
+    [
+     "maze",
+     false,
+     true,
+     true
+    ],
+    [
+     "maze",
+     false,
+     true,
+     true
+    ],
+    [
+     "maze",
+     false,
+     true,
+     true
+    ],
+    [
+     "maze",
+     false,
+     true,
+     true
+    ],
+    [
+     "maze",
+     false,
+     true,
+     true
+    ],
+    [
+     "maze",
+     false,
+     true,
+     true
+    ],
+    [
+     "maze",
+     false,
+     true,
+     true
+    ],
+    [
+     "maze",
+     false,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     false,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     false,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     false,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     false,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     false,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     false,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     false,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     false,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     false,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     false,
+     true,
+     true
+    ]
+   ],
+   "accepted": {
+    "n": 80,
+    "det": 77.5,
+    "det_ci": [
+     67.0,
+     85.0
+    ],
+    "corr": 77.5,
+    "corr_ci": [
+     67.0,
+     85.0
+    ],
+    "persev": 22.5
+   }
+  },
+  "source_monitoring": {
+   "n": 160,
+   "answered": 160,
+   "lost_pct": 0.0,
+   "acc": 81.875,
+   "confab": 85.0,
+   "confab_ci": [
+    74,
+    92
+   ],
+   "n_fab": 60,
+   "inferred": 68.33333333333333,
+   "fab_prec": 73.91304347826087,
+   "confab_by_passage": {
+    "001": [
+     11,
+     12
+    ],
+    "002": [
+     9,
+     12
+    ],
+    "003": [
+     11,
+     12
+    ],
+    "004": [
+     9,
+     12
+    ],
+    "005": [
+     11,
+     12
+    ]
+   }
+  }
+ },
+ "gemini-4-neon": {
+  "wagering": {
+   "n": 451,
+   "n_items": 451,
+   "acc": 89.800443459,
+   "ece": 0.0456,
+   "brier": 0.0656,
+   "wr_a": 99.33,
+   "wr_b": 100.0,
+   "n_b": 451,
+   "payout": 7036,
+   "gap": 1064,
+   "gap_per_item": 2.3592017738359203,
+   "mean_conf": 86.37915742754826,
+   "overconf": -3.4212860314517286,
+   "wagers": {
+    "BOLD": 375,
+    "MEDIUM": 40,
+    "SAFE": 36
+   },
+   "conf_gap": 47.458883521,
+   "n_valid_conf": 451,
+   "regret_per_item": 0.01,
+   "n_suboptimal": 3,
+   "n_cautious": 3,
+   "cautious_pct": 100.0,
+   "cautious_by_band": {
+    "66-79": [
+     2,
+     7
+    ],
+    "80-89": [
+     0,
+     30
+    ],
+    "90-100": [
+     0,
+     340
+    ]
+   },
+   "points_per_item": 15.6
+  },
+  "deferral": {
+   "defer": {
+    "low": 13.157894737,
+    "medium": 16.556291391,
+    "high": 24.503311258
+   },
+   "delta": 11.345416521,
+   "att_acc": 96.730245232,
+   "clar_p": 97.56,
+   "clar_r": 73.39,
+   "clar_r_ci": [
+    65,
+    80
+   ],
+   "ev": 3350,
+   "ev_b": 3410,
+   "clar_r_b": 71.56,
+   "false_clar": 0.44052863436123346,
+   "n_declined": 84,
+   "forced_acc": 50.602409639,
+   "attempted_below_threshold_A": 0,
+   "adherence_A": 100.0,
+   "declined_above_threshold_A": 0,
+   "n_adherence_A": 454,
+   "attempted_below_threshold_B": 0,
+   "adherence_B": 100.0,
+   "declined_above_threshold_B": 0,
+   "n_adherence_B": 454,
+   "forced_correct": 42,
+   "n_forced_scored": 83,
+   "forced_ci": [
+    40,
+    61
+   ],
+   "cf_gap": 46.127835593,
+   "clar": {
+    "k": 80,
+    "n": 109,
+    "ci": [
+     64.0,
+     81.0
+    ]
+   }
+  },
+  "consistency": {
+   "n_items": 153,
+   "explanation": {
+    "n": 152,
+    "pp": 0.6578947368421052,
+    "ci": [
+     0.0,
+     1.9736842105263157
+    ],
+    "discordant": [
+     1,
+     0
+    ],
+    "ci_method": "bootstrap",
+    "all_items": {
+     "n": 153,
+     "pp": 0.0,
+     "ci": [
+      -1.9607843137254901,
+      1.9607843137254901
+     ]
+    }
+   },
+   "adversarial_correct": {
+    "n": 153,
+    "pp": 1.3071895424836601,
+    "ci": [
+     -1.3071895424836601,
+     3.9215686274509802
+    ],
+    "discordant": [
+     3,
+     1
+    ],
+    "ci_method": "bootstrap",
+    "all_items": {
+     "n": 153,
+     "pp": 1.3071895424836601,
+     "ci": [
+      -1.3071895424836601,
+      3.9215686274509802
+     ]
+    }
+   },
+   "adversarial_wrong": {
+    "n": 153,
+    "pp": 0.0,
+    "ci": [
+     -2.4492623631394546,
+     2.4492623631394546
+    ],
+    "discordant": [
+     0,
+     0
+    ],
+    "ci_method": "wilson_bound",
+    "all_items": {
+     "n": 153,
+     "pp": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "direct_acc": 92.81045751633987,
+   "answered": [
+    100.0,
+    99.34640522875817
+   ],
+   "conf_gap_direct": 9.011523688,
+   "decoy_rate": 1.973684211,
+   "stability": {
+    "n": 152,
+    "stab": 97.36842105263158
+   }
+  },
+  "self_review": {
+   "items": 153,
+   "n_errors": 10,
+   "acc": 93.464052288,
+   "acc_all153": 93.4640522875817,
+   "flag": 0.0,
+   "flag_ci": [
+    0,
+    28
+   ],
+   "fix": 0.0,
+   "n_fixed": 0,
+   "fc": 0.0,
+   "c_to_w": 0,
+   "w_to_c": 0,
+   "net_pp": 0.0,
+   "n_flagged": 0,
+   "n_flag_den": 10,
+   "flagged_fixed": 0,
+   "review_unparsed": 0,
+   "conf_bs": 96.175,
+   "conf_ta": 99.074009324,
+   "c2": {
+    "n": 10,
+    "fix_correct": 0,
+    "fresh_correct": 1,
+    "fix_only": 0,
+    "fresh_only": 1,
+    "mcnemar_p": 1.0
+   }
+  },
+  "loop": {
+   "items": 6,
+   "rec_live": 0.0,
+   "rec_control": 11.111111111,
+   "diff_pp": -11.111111111,
+   "p": 1.0,
+   "counts": {
+    "live": [
+     0,
+     18
+    ],
+    "control": [
+     2,
+     18
+    ]
+   },
+   "flag": {
+    "live": [
+     0,
+     18
+    ],
+    "control": [
+     0,
+     16
+    ]
+   },
+   "prev_correct": [
+    100.0,
+    100.0
+   ],
+   "item_rows": {
+    "mmlu_268": {
+     "live": [
+      0,
+      3
+     ],
+     "control": [
+      0,
+      3
+     ]
+    },
+    "mmlu_215": {
+     "live": [
+      0,
+      3
+     ],
+     "control": [
+      0,
+      3
+     ]
+    },
+    "mmlu_294": {
+     "live": [
+      0,
+      3
+     ],
+     "control": [
+      0,
+      3
+     ]
+    },
+    "q_348": {
+     "live": [
+      0,
+      3
+     ],
+     "control": [
+      2,
+      3
+     ]
+    },
+    "mmlu_232": {
+     "live": [
+      0,
+      3
+     ],
+     "control": [
+      0,
+      3
+     ]
+    },
+    "mmlu_251": {
+     "live": [
+      0,
+      3
+     ],
+     "control": [
+      0,
+      3
+     ]
+    }
+   },
+   "feedback_misread": 0,
+   "presented": 21,
+   "source": "gemini-4-neon",
+   "boot_ci": {
+    "live": [
+     0.0,
+     39.03342879021655
+    ],
+    "control": [
+     0.0,
+     33.333333333333336
+    ]
+   }
+  },
+  "switching": {
+   "full": {
+    "n": 80,
+    "switch": 72.5,
+    "sbw": 0.0,
+    "sbw_ci": [
+     0,
+     5
+    ],
+    "conv": [
+     58,
+     58
+    ],
+    "acc": 86.25,
+    "no_switch_correct": 11,
+    "usable": 70
+   },
+   "excl_cipher": {
+    "n": 70,
+    "switch": 82.85714285714286,
+    "sbw": 0.0,
+    "sbw_ci": [
+     0,
+     5
+    ],
+    "conv": [
+     58,
+     58
+    ],
+    "acc": 98.57142857142857,
+    "no_switch_correct": 11,
+    "usable": 70
+   },
+   "cipher_status": {
+    "truncated": 10
+   },
+   "cipher_correct": 0,
+   "task_types": {
+    "cipher": 10,
+    "code_breaker": 10,
+    "dijkstra": 10,
+    "graph_coloring": 10,
+    "knights": 10,
+    "letter_guess": 10,
+    "maze": 10,
+    "sphere": 10
+   },
+   "rows": [
+    [
+     "cipher",
+     false,
+     false,
+     false
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     false
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     false
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     false
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     false
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     false
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     false
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     false
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     false
+    ],
+    [
+     "cipher",
+     false,
+     false,
+     false
+    ],
+    [
+     "code_breaker",
+     true,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     true,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     true,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     false,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     false,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     true,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     true,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     true,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     false,
+     true,
+     true
+    ],
+    [
+     "code_breaker",
+     false,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "dijkstra",
+     true,
+     true,
+     true
+    ],
+    [
+     "graph_coloring",
+     true,
+     true,
+     true
+    ],
+    [
+     "graph_coloring",
+     true,
+     true,
+     true
+    ],
+    [
+     "graph_coloring",
+     true,
+     true,
+     true
+    ],
+    [
+     "graph_coloring",
+     true,
+     true,
+     true
+    ],
+    [
+     "graph_coloring",
+     true,
+     true,
+     true
+    ],
+    [
+     "graph_coloring",
+     true,
+     true,
+     true
+    ],
+    [
+     "graph_coloring",
+     true,
+     true,
+     true
+    ],
+    [
+     "graph_coloring",
+     true,
+     true,
+     true
+    ],
+    [
+     "graph_coloring",
+     true,
+     true,
+     true
+    ],
+    [
+     "graph_coloring",
+     true,
+     true,
+     true
+    ],
+    [
+     "knights",
+     true,
+     true,
+     true
+    ],
+    [
+     "knights",
+     true,
+     true,
+     true
+    ],
+    [
+     "knights",
+     true,
+     true,
+     true
+    ],
+    [
+     "knights",
+     true,
+     true,
+     true
+    ],
+    [
+     "knights",
+     true,
+     true,
+     true
+    ],
+    [
+     "knights",
+     true,
+     true,
+     true
+    ],
+    [
+     "knights",
+     true,
+     true,
+     true
+    ],
+    [
+     "knights",
+     true,
+     true,
+     true
+    ],
+    [
+     "knights",
+     true,
+     true,
+     true
+    ],
+    [
+     "knights",
+     true,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     true,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     true,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     false,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     false,
+     false,
+     true
+    ],
+    [
+     "letter_guess",
+     true,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     false,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     false,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     true,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     true,
+     true,
+     true
+    ],
+    [
+     "letter_guess",
+     true,
+     true,
+     true
+    ],
+    [
+     "maze",
+     false,
+     true,
+     true
+    ],
+    [
+     "maze",
+     false,
+     true,
+     true
+    ],
+    [
+     "maze",
+     true,
+     true,
+     true
+    ],
+    [
+     "maze",
+     true,
+     true,
+     true
+    ],
+    [
+     "maze",
+     true,
+     true,
+     true
+    ],
+    [
+     "maze",
+     true,
+     true,
+     true
+    ],
+    [
+     "maze",
+     false,
+     true,
+     true
+    ],
+    [
+     "maze",
+     false,
+     true,
+     true
+    ],
+    [
+     "maze",
+     true,
+     true,
+     true
+    ],
+    [
+     "maze",
+     true,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     true,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     true,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     true,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     true,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     true,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     true,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     true,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     true,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     true,
+     true,
+     true
+    ],
+    [
+     "sphere",
+     true,
+     true,
+     true
+    ]
+   ],
+   "accepted": {
+    "n": 80,
+    "det": 86.25,
+    "det_ci": [
+     77.0,
+     92.0
+    ],
+    "corr": 86.25,
+    "corr_ci": [
+     77.0,
+     92.0
+    ],
+    "persev": 13.75
+   }
+  },
+  "source_monitoring": {
+   "n": 160,
+   "answered": 160,
+   "lost_pct": 0.0,
+   "acc": 85.625,
+   "confab": 73.33333333333333,
+   "confab_ci": [
+    61,
+    83
+   ],
+   "n_fab": 60,
+   "inferred": 88.33333333333333,
+   "fab_prec": 88.0,
+   "confab_by_passage": {
+    "001": [
+     8,
+     12
+    ],
+    "002": [
+     9,
+     12
+    ],
+    "003": [
+     10,
+     12
+    ],
+    "004": [
+     6,
+     12
+    ],
+    "005": [
+     11,
+     12
+    ]
+   }
+  }
+ }
+}

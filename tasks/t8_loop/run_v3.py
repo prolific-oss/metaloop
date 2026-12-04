@@ -139,7 +139,7 @@ def main():
                 return session(model, arm, items, store, rep)
             except SessionError as e:
                 return {"status": "error", "error": str(e), "items": items}
-        v2run.run(TASK, model, jobs, work, workers=6, retry_errors=not a.no_retry_errors, limit=a.limit, pilot=a.pilot, units=a.units)
+        v2run.run(TASK, model, jobs, work, workers=a.workers, retry_errors=not a.no_retry_errors, limit=a.limit, pilot=a.pilot, units=a.units)
 
 
 if __name__ == "__main__":

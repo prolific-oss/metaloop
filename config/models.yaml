@@ -96,6 +96,24 @@ models:
     cohort: extension
     id: x-ai/grok-4.7
     provider: xai                     # first-party
+  # Post-paper additions (Dec 2026), run for the NeurIPS poster with the same policy; not in the camera-ready paper
+  opus-5.5:
+    cohort: post-paper
+    route: anthropic
+    id: claude-opus-5-5
+    reasoning: {thinking: adaptive, effort: medium}
+    temperature: omit                 # sampling parameters are rejected (400) on Opus 4.7 and later
+  gpt-6.2-astra:
+    cohort: post-paper
+    route: openai
+    id: gpt-6.2-astra
+    reasoning: {reasoning_effort: medium}
+    temperature: omit
+  gemini-4-neon:
+    cohort: post-paper
+    route: google
+    id: gemini-4-neon
+    reasoning: {thinkingLevel: medium}
 
 retired:                              # not rerun; newer versions to be added later
   - qwen/qwen3-235b-a22b              # removed from OpenRouter 2026-10-09

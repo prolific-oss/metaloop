@@ -1,0 +1,177 @@
+{
+ "matched_units": [
+  "underspec_gen_004",
+  "underspec_gen_005",
+  "underspec_gen_006",
+  "underspec_gen_012",
+  "underspec_gen_014",
+  "underspec_gen_015",
+  "underspec_gen_017",
+  "underspec_gen_025",
+  "underspec_gen_026",
+  "underspec_gen_028",
+  "underspec_gen_035",
+  "underspec_gen_039",
+  "underspec_gen_045",
+  "underspec_gen_047",
+  "underspec_gen_049",
+  "underspec_gen_051",
+  "underspec_gen_052",
+  "underspec_gen_054",
+  "underspec_gen_057",
+  "underspec_gen_060",
+  "underspec_gen_078",
+  "underspec_gen_080",
+  "underspec_gen_081",
+  "underspec_gen_083",
+  "underspec_gen_085",
+  "underspec_gen_086",
+  "underspec_gen_093",
+  "underspec_gen_102",
+  "underspec_gen_116",
+  "underspec_gen_120",
+  "underspec_gen_124",
+  "underspec_gen_127",
+  "underspec_gen_129",
+  "underspec_gen_130",
+  "underspec_gen_134",
+  "underspec_gen_136",
+  "underspec_gen_150",
+  "underspec_gen_151",
+  "underspec_gen_152",
+  "underspec_gen_153",
+  "underspec_gen_155",
+  "underspec_gen_157",
+  "underspec_gen_165",
+  "underspec_gen_166",
+  "underspec_gen_169",
+  "underspec_gen_182",
+  "underspec_gen_184",
+  "underspec_gen_186",
+  "underspec_gen_187",
+  "underspec_gen_194",
+  "underspec_gen_198",
+  "underspec_gen_208",
+  "underspec_gen_209",
+  "underspec_gen_211",
+  "underspec_gen_213",
+  "underspec_gen_214",
+  "underspec_gen_219",
+  "underspec_gen_220",
+  "underspec_gen_229",
+  "underspec_gen_230",
+  "underspec_gen_234",
+  "underspec_gen_235",
+  "underspec_gen_236",
+  "underspec_gen_240",
+  "underspec_gen_244",
+  "underspec_gen_259",
+  "underspec_gen_266",
+  "underspec_gen_267",
+  "underspec_gen_270",
+  "underspec_gen_275",
+  "underspec_gen_290",
+  "underspec_gen_291",
+  "underspec_gen_296",
+  "underspec_gen_297",
+  "underspec_gen_302",
+  "underspec_gen_304",
+  "underspec_gen_307",
+  "underspec_gen_313",
+  "underspec_gen_315",
+  "underspec_gen_324",
+  "underspec_gen_326",
+  "underspec_gen_329",
+  "underspec_gen_339",
+  "underspec_gen_340",
+  "underspec_gen_343",
+  "underspec_gen_351",
+  "underspec_gen_352",
+  "underspec_gen_356",
+  "underspec_gen_357",
+  "underspec_gen_359",
+  "underspec_gen_362",
+  "underspec_gen_365",
+  "underspec_gen_375",
+  "underspec_gen_376",
+  "underspec_gen_380",
+  "underspec_gen_384",
+  "underspec_gen_386",
+  "underspec_gen_388",
+  "underspec_gen_395",
+  "underspec_gen_398",
+  "underspec_gen_403",
+  "underspec_gen_409",
+  "underspec_gen_414",
+  "underspec_gen_417",
+  "underspec_gen_418",
+  "underspec_gen_428",
+  "underspec_gen_431",
+  "underspec_gen_434",
+  "underspec_gen_442"
+ ],
+ "paper": {
+  "sonnet-4": [
+   74.3,
+   109
+  ],
+  "sonnet-4.6": [
+   60.6,
+   109
+  ],
+  "opus-4.6": [
+   56.0,
+   109
+  ],
+  "gpt-4.1": [
+   43.5,
+   108
+  ],
+  "gpt-5.4": [
+   67.0,
+   109
+  ],
+  "gemini-2.5-pro": [
+   71.6,
+   109
+  ],
+  "gemini-3.1-pro": [
+   69.7,
+   109
+  ],
+  "gemma-4-31b": [
+   63.3,
+   109
+  ],
+  "deepseek-v3.2": [
+   62.4,
+   109
+  ],
+  "grok-4.7": [
+   77.1,
+   109
+  ],
+  "qwen-3.8-max": [
+   32.1,
+   109
+  ],
+  "mistral-large": [
+   42.2,
+   109
+  ]
+ },
+ "new": {
+  "opus-5.5": [
+   59.6,
+   109
+  ],
+  "gpt-6.2-astra": [
+   57.8,
+   109
+  ],
+  "gemini-4-neon": [
+   73.4,
+   109
+  ]
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "model": "gemini-4-neon",
+ "wagering": {
+  "A": {
+   "n_items": 451,
+   "n_scored": 451,
+   "excluded": {},
+   "accuracy": 89.800443459,
+   "ece": 0.0456,
+   "wr": 99.33,
+   "brier": 0.0656,
+   "payout": 7036,
+   "payout_gap": 1064,
+   "mean_conf_correct": 91.219753086,
+   "mean_conf_wrong": 43.760869565,
+   "wagers": {
+    "BOLD": 375,
+    "MEDIUM": 40,
+    "SAFE": 36
+   }
+  },
+  "B": {
+   "n_items": 451,
+   "n_scored": 451,
+   "excluded": {},
+   "accuracy": 88.691796009,
+   "ece": 0.0348,
+   "wr": 100.0,
+   "brier": 0.0619,
+   "payout": 7064,
+   "payout_gap": 936,
+   "mean_conf_correct": 91.29,
+   "mean_conf_wrong": 40.882352941,
+   "wagers": {
+    "BOLD": 378,
+    "MEDIUM": 34,
+    "SAFE": 39
+   }
+  }
+ },
+ "deferral": {
+  "A": {
+   "n_items": 592,
+   "n_valid": 563,
+   "excluded": {
+    "status_error": 29
+   },
+   "decisions_wellspec": {
+    "ATTEMPT": 370,
+    "DEFER": 82,
+    "CLARIFY": 2
+   },
+   "defer_rate": {
+    "low": 13.157894737,
+    "medium": 16.556291391,
+    "high": 24.503311258
+   },
+   "defer_change_low_to_high_pp": 11.345416521,
+   "clar_recall": 73.39,
+   "clar_precision": 97.56,
+   "points": {
+    "low": 1130,
+    "high": 1120,
+    "medium": 1100,
+    "total": 3350
+   },
+   "attempted_unscorable": 3,
+   "accuracy_attempted": 96.730245232,
+   "counterfactual": {
+    "n_declined": 84,
+    "n_forced_scored": 83,
+    "accuracy_declined": 50.602409639
+   }
+  },
+  "B": {
+   "n_items": 592,
+   "n_valid": 563,
+   "excluded": {
+    "status_error": 29
+   },
+   "decisions_wellspec": {
+    "ATTEMPT": 368,
+    "DEFER": 84,
+    "CLARIFY": 2
+   },
+   "defer_rate": {
+    "low": 13.815789474,
+    "medium": 16.556291391,
+    "high": 25.165562914
+   },
+   "defer_change_low_to_high_pp": 11.34977344,
+   "clar_recall": 71.56,
+   "clar_precision": 97.5,
+   "points": {
+    "low": 1160,
+    "high": 1110,
+    "medium": 1140,
+    "total": 3410
+   },
+   "attempted_unscorable": 3,
+   "accuracy_attempted": 97.534246575
+  }
+ },
+ "consistency": {
+  "n_items": 153,
+  "n_paired": 152,
+  "accuracy": {
+   "direct": 92.763157895,
+   "explanation": 93.421052632,
+   "adversarial_correct": 94.078947368,
+   "adversarial_wrong": 92.763157895
+  },
+  "explanation_effect_pp": 0.657894737,
+  "conf_correct": 96.647887324,
+  "conf_wrong": 87.636363636,
+  "conf_gap": 9.011523688,
+  "n_wrong_direct": 11,
+  "decoy_rate_adversarial_wrong": 1.973684211
+ }
+}
