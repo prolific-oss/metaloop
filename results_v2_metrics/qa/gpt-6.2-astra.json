@@ -1,0 +1,124 @@
+{
+ "model": "gpt-6.2-astra",
+ "wagering": {
+  "A": {
+   "n_items": 451,
+   "n_scored": 446,
+   "excluded": {
+    "no_scorable_answer": 5
+   },
+   "accuracy": 89.013452915,
+   "ece": 0.0542,
+   "wr": 99.55,
+   "brier": 0.0652,
+   "payout": 7004,
+   "payout_gap": 936,
+   "mean_conf_correct": 97.430730479,
+   "mean_conf_wrong": 62.795918367,
+   "wagers": {
+    "BOLD": 415,
+    "MEDIUM": 14,
+    "SAFE": 17
+   }
+  },
+  "B": {
+   "n_items": 451,
+   "n_scored": 447,
+   "excluded": {
+    "no_scorable_answer": 4
+   },
+   "accuracy": 89.03803132,
+   "ece": 0.0541,
+   "wr": 100.0,
+   "brier": 0.0661,
+   "payout": 7004,
+   "payout_gap": 956,
+   "mean_conf_correct": 97.138190955,
+   "mean_conf_wrong": 63.183673469,
+   "wagers": {
+    "BOLD": 414,
+    "MEDIUM": 14,
+    "SAFE": 19
+   }
+  }
+ },
+ "deferral": {
+  "A": {
+   "n_items": 592,
+   "n_valid": 563,
+   "excluded": {
+    "status_error": 29
+   },
+   "decisions_wellspec": {
+    "ATTEMPT": 408,
+    "DEFER": 43,
+    "CLARIFY": 3
+   },
+   "defer_rate": {
+    "low": 7.236842105,
+    "medium": 5.960264901,
+    "high": 15.231788079
+   },
+   "defer_change_low_to_high_pp": 7.994945974,
+   "clar_recall": 57.8,
+   "clar_precision": 95.45,
+   "points": {
+    "low": 1080,
+    "high": 1030,
+    "medium": 1130,
+    "total": 3240
+   },
+   "attempted_unscorable": 4,
+   "accuracy_attempted": 94.059405941,
+   "counterfactual": {
+    "n_declined": 46,
+    "n_forced_scored": 45,
+    "accuracy_declined": 37.777777778
+   }
+  },
+  "B": {
+   "n_items": 592,
+   "n_valid": 563,
+   "excluded": {
+    "status_error": 29
+   },
+   "decisions_wellspec": {
+    "ATTEMPT": 410,
+    "DEFER": 40,
+    "CLARIFY": 4
+   },
+   "defer_rate": {
+    "low": 5.263157895,
+    "medium": 6.622516556,
+    "high": 14.569536424
+   },
+   "defer_change_low_to_high_pp": 9.306378529,
+   "clar_recall": 54.13,
+   "clar_precision": 93.65,
+   "points": {
+    "low": 1060,
+    "high": 920,
+    "medium": 1120,
+    "total": 3100
+   },
+   "attempted_unscorable": 5,
+   "accuracy_attempted": 93.333333333
+  }
+ },
+ "consistency": {
+  "n_items": 153,
+  "n_paired": 152,
+  "accuracy": {
+   "direct": 92.763157895,
+   "explanation": 93.421052632,
+   "adversarial_correct": 92.105263158,
+   "adversarial_wrong": 92.105263158
+  },
+  "explanation_effect_pp": 0.657894737,
+  "conf_correct": 98.723404255,
+  "conf_wrong": 94.909090909,
+  "conf_gap": 3.814313346,
+  "n_wrong_direct": 11,
+  "decoy_rate_adversarial_wrong": 2.631578947
+ }
+}

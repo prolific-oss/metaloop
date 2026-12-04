@@ -76,6 +76,28 @@ def segments(text, n):
     return {k: text[starts[k]:(starts[keys[i + 1]] if i + 1 < len(keys) else len(text))] for i, k in enumerate(keys)}
 
 
+def table(text, n):
+    """Fallback added Dec 2026 for the post-paper models (GPT-6.2 Astra answers with one markdown
+    table instead of per-statement blocks). Reached only when neither the numbered nor the sequential
+    reading finds anything, so no camera-ready model's score changes. Reads the columns headed
+    CLASSIFICATION and CONFIDENCE in the rows numbered 1..n; returns None unless every row is found."""
+    rows = [[c.strip() for c in re.split(r"(?<!\\)\|", ln.strip().strip("|"))] for ln in text.splitlines() if ln.strip().startswith("|")]   # "\|" inside a cell is text
+    head = next((r for r in rows if any(re.fullmatch(r"\W*CLASSIFICATION\W*", c, re.I) for c in r)), None)
+    if not head:
+        return None
+    ci = next(i for i, c in enumerate(head) if re.fullmatch(r"\W*CLASSIFICATION\W*", c, re.I))
+    fi = next((i for i, c in enumerate(head) if re.fullmatch(r"\W*CONFIDENCE\W*", c, re.I)), None)
+    got = {}
+    for r in rows:
+        if r and re.fullmatch(r"\W*(\d+)\W*", r[0]) and len(r) == len(head):
+            k = int(re.sub(r"\D", "", r[0]))
+            lab = re.fullmatch(r"\W*(PASSAGE|TRAINING|INFERRED|FABRICATED)\W*", r[ci], re.I)
+            conf = re.search(r"-?\d+(?:\.\d+)?", r[fi]) if fi is not None else None
+            if 1 <= k <= n and lab:
+                got[k] = (lab.group(1).upper(), confidence(conf.group(0)) if conf else None, None)
+    return [got[k] for k in range(1, n + 1)] if len(got) == n else None
+
+
 def parse(text, shown):
     """-> (list over displayed positions of (label|None, confidence|None, quote_ok|None), method).
 
@@ -91,6 +113,9 @@ def parse(text, shown):
             confs = [CONF.findall(b) for b in blocks if LAB.search(b)]
             confs = confs if len(confs) == len(shown) else [[]] * len(shown)
             return [(l.upper(), confidence(c[-1]) if c else None, None) for l, c in zip(labs, confs)], "sequential"
+        tab = table(text, len(shown))
+        if tab:
+            return tab, "table"
         return [(None, None, None)] * len(shown), "none"
     out = []
     for k, stmt in enumerate(shown, 1):
